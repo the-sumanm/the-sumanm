@@ -9,7 +9,7 @@ I am an enthusiast who loves diving into extra activities, creating side project
 - 👯 I’m looking to collaborate on enhancing network intelligence, automation.
 
 ## 📊 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=the-sumanm&show_icons=true&theme=radial)
+![Your GitHub Stats](https://github-stats-extended.vercel.app/api?username=the-sumanm&show_icons=true&theme=radial)
 
 ## 📫 Connect with me
 - LinkedIn: [www.linkedin.com/in/suman-mishra-36926413]
